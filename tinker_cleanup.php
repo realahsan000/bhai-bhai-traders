@@ -1,0 +1,10 @@
+﻿use App\Models\Product;
+use App\Models\ContactMessage;
+Product::where('name', 'Module10 Test Product')->delete();
+ContactMessage::where('name', 'Module 10 Test User')->delete();
+echo 'Products: ' . Product::count() . PHP_EOL;
+echo 'Inquiries: ' . ContactMessage::count() . PHP_EOL;
+echo 'Gallery: ' . App\Models\GalleryImage::count() . PHP_EOL;
+echo 'Categories: ' . App\Models\Category::count() . PHP_EOL;
+echo 'Brands: ' . App\Models\Brand::count() . PHP_EOL;
+echo 'Admins: ' . App\Models\User::where('is_admin', true)->count() . PHP_EOL;
